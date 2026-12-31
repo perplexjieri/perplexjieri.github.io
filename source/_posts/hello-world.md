@@ -1,5 +1,6 @@
-﻿---
+---
 title: 你好，世界
+date: 2026-10-15 21:04:50
 description: 这是博客上线后的第一篇文章，用来记录建站完成状态和后续更新方向。
 cover: /img/site-cover.webp
 top_img: /img/site-cover.webp
@@ -46,4 +47,3 @@ git add .
 git commit -m "更新文章"
 git push
 ```
-
