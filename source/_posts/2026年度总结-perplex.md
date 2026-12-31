@@ -1,6 +1,7 @@
 ---
 title: "2026年度总结"
 date: 2027-01-01 08:00:43
+permalink: 2026-summary/
 tags:
   - 年度总结
   - 赛博日志
